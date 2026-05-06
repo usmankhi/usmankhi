@@ -36,5 +36,5 @@
 
 ## 📫 Contact Me
 - 🔗 LinkedIn: [www.linkedin.com/in/usman-nawaz-ab4623394]
-- 💼 Fiverr: [your-fiverr-link]
+- 💼 Fiverr: [http://www.fiverr.com/s/6YkqGYX]
 - 📧 Email: [nawazusman928@gmail.com]
