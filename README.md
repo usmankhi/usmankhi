@@ -1,40 +1,41 @@
-# Hi, I'm Usman 👋
+# Usman Nawaz
 
-🚀 Frontend & Full Stack Web Developer
-📍 Karachi, Pakistan
-💼 Open to Freelance Projects
-
----
-
-## 🛠️ Tech Stack
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+Flutter & Frontend Developer
+Karachi, Pakistan | Open to Freelance Projects
 
 ---
 
-## 🚀 Projects
+## Tech Stack
 
-| Project | Description | Link |
+**Mobile:** Flutter, Dart, Firebase, Supabase
+
+**Web:** HTML, CSS, JavaScript, React.js
+
+**Tools:** Git, GitHub, Figma, REST APIs
+
+---
+
+## Projects
+
+| Project | Description | Tech |
 |---------|-------------|------|
-| 🌤️ Weather App | React app with live weather using OpenWeatherMap API | [View](https://github.com/usmankhi/weather-app) |
-| ✅ Todo App | Task manager built with React & Local Storage | [View](https://github.com/usmankhi/todo-app) |
-| 🌐 Portfolio | Personal portfolio website | [View](https://github.com/usmankhi/portfolio) |
+| [Doctor Appointment App](https://github.com/usmankhi/doctor-app) | Full-stack mobile app with patient, doctor and admin roles. Schedule-based booking, real-time Firestore, and rating system | Flutter + Firebase |
+| [Weather App](https://github.com/usmankhi/weather-app) | Live weather app with hourly forecast and dynamic UI based on temperature | React.js |
+| [Todo App](https://github.com/usmankhi/todo-app) | Task manager built with React and Local Storage | React.js |
+| [Portfolio](https://github.com/usmankhi/portfolio) | Personal portfolio website | HTML, CSS, JS |
 
 ---
 
-## 🌱 Currently
-- Building projects to grow my portfolio
-- Learning best practices in React & Next.js
+## Currently
+
+- Building real-world Flutter and Firebase projects
+- Learning best practices in mobile app development
 - Open to collaborations and freelance work
 
 ---
 
-## 📫 Contact Me
-- 🔗 LinkedIn: [www.linkedin.com/in/usman-nawaz-ab4623394]
-- 💼 Fiverr: [http://www.fiverr.com/s/6YkqGYX]
-- 📧 Email: [nawazusman928@gmail.com]
+## Contact
+
+- LinkedIn: [linkedin.com/in/usman-nawaz-ab4623394](https://www.linkedin.com/in/usman-nawaz-ab4623394)
+- Fiverr: [fiverr.com/s/6YkqGYX](http://www.fiverr.com/s/6YkqGYX)
+- Email: nawazusman928@gmail.com
